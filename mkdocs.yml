@@ -1,0 +1,98 @@
+site_name: Industrial Training Daily Diary
+site_description: Week-by-week record of five months of industrial training at ThinkNext Technologies (Jan–May 2026)
+site_author: Darpan Kumar
+copyright: Copyright &copy; 2026 Darpan Kumar
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.tooltips
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep orange
+      accent: orange
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep orange
+      accent: orange
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.caret
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Home: index.md
+  - About: about.md
+  - ThinkNext Technologies:
+      - Overview: thinknext/overview.md
+      - Week 1: thinknext/week-01.md
+      - Week 2: thinknext/week-02.md
+      - Week 3: thinknext/week-03.md
+      - Week 4: thinknext/week-04.md
+      - Week 5: thinknext/week-05.md
+      - Week 6: thinknext/week-06.md
+      - Week 7: thinknext/week-07.md
+      - Week 8: thinknext/week-08.md
+      - Week 9: thinknext/week-09.md
+      - Week 10: thinknext/week-10.md
+      - Week 11: thinknext/week-11.md
+      - Week 12: thinknext/week-12.md
+      - Week 13: thinknext/week-13.md
+      - Week 14: thinknext/week-14.md
+      - Week 15: thinknext/week-15.md
+      - Week 16: thinknext/week-16.md
+      - Week 17: thinknext/week-17.md
+      - Week 18: thinknext/week-18.md
+      - Week 19: thinknext/week-19.md
+      - Week 20: thinknext/week-20.md
+      - Week 21: thinknext/week-21.md
